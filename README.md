@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="assets/powpow.jpg" width="100%" alt="Pixel-art Zaun cityscape"/>
+<img src="assets/eyes.jpg" width="100%" alt="eyes"/>
 
 <br>
 
@@ -45,7 +45,7 @@ and occasionally wondering why something worked five minutes ago.
 
 <div align="center">
 
-<img src="assets/graffitti.jpg" width="100%" alt="Pixel-art graffiti"/>
+<img src="assets/tape.jpg" width="100%" alt="Pixel-art graffiti"/>
 
 ### stuff i've been messing with
 
@@ -72,7 +72,7 @@ and occasionally wondering why something worked five minutes ago.
 
 <div align="center">
 
-<img src="assets/divider.png" width="65%" alt="Pixel-art divider"/>
+<img src="assets/divider.jpg" width="65%" alt="Pixel-art divider"/>
 
 </div>
 
@@ -92,18 +92,7 @@ check the damn repositories :P
 
 <table border="0">
 <tr>
-<td align="center" width="33%">
 
-<img src="assets/rb.jpg" width="100" alt="Pixel-art Formula 1 car"/>
-
-Simply Lovely
-
-</td>
-<td align="center" width="33%">
-
-<img src="assets/divider.jpg" width="100" alt="Pixel-art Arcane character"/>
-
-</td>
 <td align="center" width="33%">
 
 <img src="assets/graffitti.jpg" width="100" alt="Pixel-art graffiti"/>
