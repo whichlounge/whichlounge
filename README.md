@@ -14,7 +14,6 @@
 currently studying, coding, breaking things (ethically, unfortunately)
 <br>
 
-<img src="assets/hands.jpg" width="100%" alt="hands" height="1%"/>
 
 </div>
 
@@ -33,7 +32,7 @@ currently studying, coding, breaking things (ethically, unfortunately)
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="assets/0.jpg" width="180" alt="cat-lion"/>
+<img src="assets/maxs.jpg" width="180" alt="cat-lion"/>
 
 </td>
 </tr>
