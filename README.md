@@ -71,16 +71,6 @@ currently studying, coding, breaking things (ethically, unfortunately)
 
 check the damn repositories :P
 
-<div align="center">
-
-<img src="assets/terminal.jpg" width="35%" alt="Pixel-art computer terminal"/>
-
-</div>
-
-
-
-
-*somewhere between Zaun and the terminal.*
 
 
 <div  align="center" width="100%">
