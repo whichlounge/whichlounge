@@ -69,7 +69,7 @@ check the damn repositories :P
 
 <div  align="center" width="100%">
 
-<img src="assets/graffitti.jpg" alt="Pixel-art graffiti"/>
+<img src="assets/jinx.jpg" alt="jinx"/>
 
 </div>
 
