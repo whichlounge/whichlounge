@@ -59,6 +59,12 @@ and occasionally wondering why something worked five minutes ago.
 <img src="https://img.shields.io/badge/MongoDB-252033?style=flat-square&logo=mongodb&logoColor=8bd49c"/>
 <img src="https://img.shields.io/badge/Wireshark-252033?style=flat-square&logo=wireshark&logoColor=9bd8ed"/>
 <img src="https://img.shields.io/badge/Git-252033?style=flat-square&logo=git&logoColor=f0a080"/>
+<img src="https://img.shields.io/badge/MySQL_Workbench-252033?style=flat-square&logo=mysql&logoColor=9bd8ed"/>
+<img src="https://img.shields.io/badge/Jupyter_Notebook-252033?style=flat-square&logo=jupyter&logoColor=f0a080"/>
+<img src="https://img.shields.io/badge/Wazuh-252033?style=flat-square&logo=wazuh&logoColor=9bd8ed"/>
+<img src="https://img.shields.io/badge/Nmap-252033?style=flat-square&logo=linux&logoColor=8bd49c"/>
+<img src="https://img.shields.io/badge/Google_Colab-252033?style=flat-square&logo=googlecolab&logoColor=f0c674"/>
+<img src="https://img.shields.io/badge/Mermaid-252033?style=flat-square&logo=mermaid&logoColor=9bd8ed"/>
 </p>
 
 <div align="center">
