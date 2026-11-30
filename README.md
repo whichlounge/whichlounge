@@ -67,11 +67,11 @@ check the damn repositories :P
 
 
 
-<div  align="center" width="100%">
+<!-- <div  align="center" width="100%">
 
 <img src="assets/jinx.jpg" alt="jinx"/>
 
-</div>
+</div>*/ -->
 
 
 `error: vulnerability not found`
