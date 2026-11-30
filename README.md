@@ -14,7 +14,7 @@
 currently studying, coding, breaking things (ethically, unfortunately)
 <br>
 
-<img src="assets/hands.jpg" width="80%" alt="hands" height="20%"/>
+<img src="assets/hands.jpg" width="100%" alt="hands" height="10%"/>
 
 </div>
 
