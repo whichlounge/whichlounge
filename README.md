@@ -90,7 +90,7 @@ check the damn repositories :P
 <table border="0">
 <tr>
 
-<td align="center" width="33%">
+<td align="center" width="100%">
 
 <img src="assets/graffitti.jpg" width="100" alt="Pixel-art graffiti"/>
 
