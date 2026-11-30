@@ -2,6 +2,14 @@ zuhaaman@github
 - - - - - - - - - -
  Islamabad, Pakistan :P
 
+<div align="center">
+
+# ✦ WELCOME TO MY LITTLE CORNER OF ZAUN ✦
+
+[![Enter the Pixel World](https://img.shields.io/badge/ENTER-THE_PIXEL_WORLD-ec4899?style=for-the-badge&logo=github&logoColor=white)](https://whichlounge.github.io/whichlounge/)
+
+</div>
+
 **cyber sec | developer | AI/ML**
 
 intersection of security, software development and AI.
