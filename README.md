@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="assets/powpow.png" width="100%" alt="Pixel-art Zaun cityscape"/>
+<img src="assets/powpow.jpg" width="100%" alt="Pixel-art Zaun cityscape"/>
 
 <br>
 
@@ -16,7 +16,7 @@ and occasionally wondering why something worked five minutes ago.
 
 <br>
 
-<img src="assets/pixel-divider.png" width="65%" alt="Pixel-art divider"/>
+<img src="assets/pixeleye.jpg" width="65%" alt="Pixel-art divider"/>
 
 </div>
 
@@ -35,7 +35,7 @@ and occasionally wondering why something worked five minutes ago.
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="assets/jinx-sprite.png" width="180" alt="Arcane-inspired pixel character"/>
+<img src="assets/0.jpg" width="180" alt="cat-lion"/>
 
 </td>
 </tr>
@@ -45,7 +45,7 @@ and occasionally wondering why something worked five minutes ago.
 
 <div align="center">
 
-<img src="assets/powpow.png" width="100%" alt="Pixel-art graffiti"/>
+<img src="assets/graffitti.jpg" width="100%" alt="Pixel-art graffiti"/>
 
 ### stuff i've been messing with
 
@@ -72,7 +72,7 @@ and occasionally wondering why something worked five minutes ago.
 
 <div align="center">
 
-<img src="assets/pixel-divider.png" width="65%" alt="Pixel-art divider"/>
+<img src="assets/divider.png" width="65%" alt="Pixel-art divider"/>
 
 </div>
 
@@ -84,7 +84,7 @@ check the damn repositories :P
 
 <div align="center">
 
-<img src="assets/terminal.png" width="85%" alt="Pixel-art computer terminal"/>
+<img src="assets/terminal.jpg" width="85%" alt="Pixel-art computer terminal"/>
 
 </div>
 
@@ -94,19 +94,19 @@ check the damn repositories :P
 <tr>
 <td align="center" width="33%">
 
-<img src="assets/f1-pixel.png" width="100" alt="Pixel-art Formula 1 car"/>
+<img src="assets/rb.jpg" width="100" alt="Pixel-art Formula 1 car"/>
 
 Simply Lovely
 
 </td>
 <td align="center" width="33%">
 
-<img src="assets/jinx-sprite.png" width="100" alt="Pixel-art Arcane character"/>
+<img src="assets/divider.jpg" width="100" alt="Pixel-art Arcane character"/>
 
 </td>
 <td align="center" width="33%">
 
-<img src="assets/graffiti.png" width="100" alt="Pixel-art graffiti"/>
+<img src="assets/graffitti.jpg" width="100" alt="Pixel-art graffiti"/>
 
 
 </td>
@@ -115,7 +115,7 @@ Simply Lovely
 
 <div align="center">
 
-<img src="assets/pixel-divider.png" width="65%" alt="Pixel-art divider"/>
+<img src="assets/divider.jpg" width="65%" alt="Pixel-art divider"/>
 
 *somewhere between Zaun and the terminal.*
 
