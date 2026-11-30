@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="assets/zaun-header.png" width="100%" alt="Pixel-art Zaun cityscape"/>
+<img src="assets/powpow.png" width="100%" alt="Pixel-art Zaun cityscape"/>
 
 <br>
 
