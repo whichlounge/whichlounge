@@ -9,11 +9,9 @@
 
 # oh, hi. 
 
-*cyber security student. professional overthinker.*
+*cyber sec student*
 
 currently studying, coding, breaking things (ethically, unfortunately)
-and occasionally wondering why something worked five minutes ago.
-
 <br>
 
 <img src="assets/hands.jpg" width="65%" alt="hands"/>
@@ -45,7 +43,7 @@ and occasionally wondering why something worked five minutes ago.
 
 <div align="center">
 
-<img src="assets/tape.jpg" width="100%" alt="Pixel-art graffiti"/>
+<img src="assets/tape.jpg" width="500%" alt="Pixel-art graffiti"/>
 
 ### stuff i've been messing with
 
@@ -67,24 +65,22 @@ and occasionally wondering why something worked five minutes ago.
 <img src="https://img.shields.io/badge/Mermaid-252033?style=flat-square&logo=mermaid&logoColor=9bd8ed"/>
 </p>
 
-<div align="center">
-
-<img src="assets/divider.jpg" width="65%" alt="Pixel-art divider"/>
-
-</div>
-
 <!-- ===================== PROJECTS ===================== -->
 
 ### things i've built (or attempted to)
 
 check the damn repositories :P
 
-<div align="right">
+<div align="center">
 
-<img src="assets/terminal.jpg" width="5%" alt="Pixel-art computer terminal"/>
+<img src="assets/terminal.jpg" width="35%" alt="Pixel-art computer terminal"/>
 
 </div>
 
+
+
+
+*somewhere between Zaun and the terminal.*
 
 
 <div  align="center" width="100%">
@@ -93,12 +89,7 @@ check the damn repositories :P
 
 </div>
 
-<div align="center">
 
-<img src="assets/divider.jpg" width="65%" alt="Pixel-art divider"/>
-
-*somewhere between Zaun and the terminal.*
-
-`error 404: work-life balance not found`
+`error: vulnerability not found`
 
 </div>
