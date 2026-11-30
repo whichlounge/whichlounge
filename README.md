@@ -16,7 +16,7 @@ and occasionally wondering why something worked five minutes ago.
 
 <br>
 
-<img src="assets/pixeleye.jpg" width="65%" alt="Pixel-art divider"/>
+<img src="assets/divider.jpg" width="65%" alt="Pixel-art divider"/>
 
 </div>
 
