@@ -85,7 +85,7 @@ check the damn repositories :P
 
 <div  align="center" width="100%">
 
-<img src="assets/graffitti.jpg" width="100" alt="Pixel-art graffiti"/>
+<img src="assets/graffitti.jpg" alt="Pixel-art graffiti"/>
 
 </div>
 
