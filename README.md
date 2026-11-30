@@ -16,7 +16,7 @@ and occasionally wondering why something worked five minutes ago.
 
 <br>
 
-<img src="assets/divider.jpg" width="65%" alt="Pixel-art divider"/>
+<img src="assets/hands.jpg" width="65%" alt="hands"/>
 
 </div>
 
@@ -65,9 +65,6 @@ and occasionally wondering why something worked five minutes ago.
 <img src="https://img.shields.io/badge/Nmap-252033?style=flat-square&logo=linux&logoColor=8bd49c"/>
 <img src="https://img.shields.io/badge/Google_Colab-252033?style=flat-square&logo=googlecolab&logoColor=f0c674"/>
 <img src="https://img.shields.io/badge/Mermaid-252033?style=flat-square&logo=mermaid&logoColor=9bd8ed"/>
-<img src="https://img.shields.io/badge-TypeScript-252033?style=flat-square&logo=typescript&logoColor=9bd8ed"/>
-<img src="https://img.shields.io/badge-React-252033?style=flat-square&logo=react&logoColor=61dafb"/>
-<img src="https://img.shields.io/badge-React_Native-252033?style=flat-square&logo=react&logoColor=61dafb"/>
 </p>
 
 <div align="center">
@@ -84,7 +81,7 @@ check the damn repositories :P
 
 <div align="center">
 
-<img src="assets/terminal.jpg" width="85%" alt="Pixel-art computer terminal"/>
+<img src="assets/terminal.jpg" width="35%" alt="Pixel-art computer terminal"/>
 
 </div>
 
