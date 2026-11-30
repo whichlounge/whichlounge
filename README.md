@@ -79,9 +79,9 @@ and occasionally wondering why something worked five minutes ago.
 
 check the damn repositories :P
 
-<div align="center">
+<div align="right">
 
-<img src="assets/terminal.jpg" width="35%" alt="Pixel-art computer terminal"/>
+<img src="assets/terminal.jpg" width="5%" alt="Pixel-art computer terminal"/>
 
 </div>
 
