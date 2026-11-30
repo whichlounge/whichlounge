@@ -41,13 +41,8 @@ currently studying, coding, breaking things (ethically, unfortunately)
 
 <!-- ===================== TECH STACK ===================== -->
 
-<div align="center">
-
-<img src="assets/tape.jpg" width="500%" alt="Pixel-art graffiti"/>
 
 ### stuff i've been messing with
-
-</div>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Python-252033?style=flat-square&logo=python&logoColor=9bd8ed"/>
